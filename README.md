@@ -1,3 +1,5 @@
+[![DOI: 10.5281/zenodo.25875869](https://zenodo.org/badge/DOI/10.5281/zenodo.25875869.svg)](https://doi.org/10.5281/zenodo.25875869)
+
 # Tavola
 
 **English** | [Русский](#russian)
