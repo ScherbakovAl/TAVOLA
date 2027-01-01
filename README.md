@@ -99,8 +99,7 @@ NVIDIA driver не входят в пакет и не заменяются фа�
   Telegram: [@ALScheP](https://t.me/ALScheP).
 - Группа обсуждения в Telegram: [tavola_synth](https://t.me/tavola_synth).
 - Коммерческая лицензия: [scherbakov.al@gmail.com](mailto:scherbakov.al@gmail.com).
-- Добровольная поддержка проекта: [Boosty](https://boosty.to/gpu_synth/donate),
-  [PayPal](https://paypal.me/scherbakovall). Пожертвование не является
+- Добровольная поддержка проекта: [Boosty](https://boosty.to/gpu_synth/donate). Пожертвование не является
   оплатой лицензии и не открывает обязательные функции.
 
 Версия приложения: 0.8.0. Дата документа: 2026-12-20.
