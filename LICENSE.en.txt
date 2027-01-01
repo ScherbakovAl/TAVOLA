@@ -1,0 +1,98 @@
+TAVOLA LICENSE AGREEMENT (FREEWARE)
+
+Document version: 2026-12-19.
+Rights holder: Алексей Щербаков / Aliaksey Shcharbakou.
+Commercial licensing contact: scherbakov.al@gmail.com.
+Telegram: @ALScheP.
+Telegram discussion group: https://t.me/tavola_synth.
+Official release page: https://github.com/ScherbakovAl/TAVOLA.
+
+1. Subject of the Agreement
+
+This agreement governs the use of the Tavola program and the data files included
+in its official package (hereinafter the "Program"). Rights to third-party
+components belong to their rights holders and are defined by their licenses;
+see THIRD_PARTY_NOTICES.txt.
+
+The source code is not provided and is not licensed under this agreement.
+
+2. Free license to the end user
+
+The rights holder grants the user a free, non-exclusive, non-transferable,
+sublicense-free license to install and run the Program for personal, educational
+and professional purposes, including professional music activity. No activation,
+license server connection, hardware binding, expiration date or payment for
+running are required.
+
+3. User-created materials
+
+The rights holder does not claim rights to sound, recordings, presets, MIDI
+recordings, videos and other results created by the user with the Program.
+The user may use and sell their recordings, give concerts, publish videos and
+conduct paid lessons without paying royalties to the rights holder of the
+Program.
+
+This permission does not transfer rights to third-party compositions,
+phonograms, MIDI files and other third-party materials. The user independently
+obtains the rights necessary to use such materials.
+
+4. Restrictions on the Program itself
+
+Without a separate prior written agreement with the rights holder, it is
+prohibited to:
+
+  a) sell copies of the Program or access to it;
+  b) create and distribute paid modified builds;
+  c) include the Program in a sold software product or provide a paid service
+     based on it;
+  d) modify the Program, remove copyright notices or present it as a product of
+     another author;
+  e) circumvent technical restrictions of the distribution, except where such
+     action is expressly permitted by a non-waivable provision of applicable law.
+
+Ordinary commercial activity using the results produced by the Program is not
+a sale of the Program itself and is permitted by section 3.
+
+5. Free distribution of the unmodified package
+
+It is permitted to freely distribute the complete official package of the
+Program without modification, in the original archive format and with all
+notices, provided that this agreement and THIRD_PARTY_NOTICES.txt are available
+to the recipient. Charging for the package, adding paid components and
+distributing modified builds require a separate written agreement.
+
+6. Voluntary donations
+
+Donations are voluntary. They are not a payment for a license, do not unlock
+mandatory features and do not create a right to special support, updates or a
+commercial license. The absence of a donation does not restrict the use cases
+permitted by this agreement.
+
+7. No promises of support or updates
+
+Support, fixes, new versions and compatibility with future operating systems,
+drivers and devices are not guaranteed unless expressly agreed otherwise in a
+separate written agreement.
+
+8. Warranties and liability
+
+To the maximum extent permitted by applicable law, the Program is provided
+"AS IS", without warranties of merchantability, fitness for a particular
+purpose, uninterrupted operation or non-infringement. The rights holder is not
+liable for indirect, incidental or consequential damages, loss of data,
+recordings or profit arising in connection with the use of the Program.
+
+Nothing in this section excludes or limits consumer rights or liability that
+cannot be excluded or limited by law. The user is responsible for backups of
+their data and for safe volume levels of the audio system.
+
+9. Termination
+
+In case of a material breach of the agreement, the permissions under it cease
+for the breaching party. At the rights holder's request, the breaching party
+must stop distribution and delete illegally distributed copies. Rights to
+recordings lawfully created by the user are not revoked thereby. The provisions
+on rights, limitations of liability and user-created materials remain in force.
+
+By running or distributing the Program, the user confirms that they have read
+this agreement and accept its terms.
